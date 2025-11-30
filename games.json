@@ -1,0 +1,14 @@
+[
+  {
+    "name": "PEAK",
+    "size": 1,
+    "image_url": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0912/DaMDXP75LV9pti5nA2IALzhO.png",
+    "magnet_url": "magnet:?xt=urn:btih:cbebddad5f7888b0e9490882c6177f3f5d71b9fa&dn=PEAK&xl=1746186392&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337"
+  },
+  {
+    "name": "Gang Beasts",
+    "size": 1,
+    "image_url": "https://m.media-amazon.com/images/M/MV5BY2NkZTAxNTQtNDg0YS00ZDdhLTk4OTgtZWQyMzJmODJlYmVkXkEyXkFqcGc@._V1_.jpg",
+    "magnet_url": "magnet:?xt=urn:btih:cac61f1169f834aef3e5ab188dd471a70f7d48e4&dn=Gang%20Beasts&xl=1095332332&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337"
+  }
+]
